@@ -5,7 +5,7 @@
 I bridge the gap between complex datasets and actionable insights. My expertise lies in building end-to-end machine learning pipelines, statistical modeling, and data architecture.
 
 - 🔭 I’ve recently worked on: **Financial sentiment analysis using LLMs**
-- 🌱 I’m currently learning: **Pipelines for visual data analysis with SQL and CNN implementations**
+- 🌱 I’m currently learning: **Pipelines for visual data analysis involving SQL and CNN implementations**
 - 💬 Talk to me about: **Deep Learning, Bayesian Statistics, Sustainability**
 
 ---
