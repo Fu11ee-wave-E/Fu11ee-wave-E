@@ -53,7 +53,7 @@ analyses and produced visualisations using PCA and t-SNE.
 #### 5. Detecting Anomalous Activity of a Ship's Engine
 - **Business Objective:** Create a reliable anomaly detection system to mitigate potential safety hazards and significant downtime that can arise from a poorly maintained ship engine.
 - **Solution:** Applied a statistical approach incorporating the interquartile range (IQR) , followed by two unsupervised ML models: One-Class Support Vector Machine and Isolation Forest.
-- **Impact & Metrics:** Determined the flagged feature threshold required for a true anomaly and accounted for roughly 37% of variance in the dataset.
+- **Impact & Metrics:** Determined the flagged feature threshold required for a true anomaly and accounted for roughly **37%** of variance in the dataset.
 - **Repository:** [View Code & Learn More](https://github.com/Fu11ee-wave-E/Detecting_Anomalous_Activity_of_a_Ship_Engine.git)
 
 ### 🌐 Where to Find Me
